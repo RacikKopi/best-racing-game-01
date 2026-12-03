@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velocity Rush — Arcade Racing</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b0e1a;height:100%;overflow:hidden;
+    font-family:'Segoe UI',Arial,Helvetica,sans-serif;}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;}
+  canvas{display:block;background:#f7c873;max-width:100vw;max-height:100vh;
+    box-shadow:0 0 60px rgba(0,0,0,.6);}
+  #hint{position:fixed;left:0;right:0;bottom:6px;text-align:center;color:#8fa3c8;
+    font-size:12px;letter-spacing:.4px;pointer-events:none;z-index:5;}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<div id="hint">Velocity Rush &mdash; keyboard racing &middot; arrows / WASD to drive &middot; SHIFT nitro &middot; P pause &middot; M mute &middot; R restart</div>
+<script src="./src/util.js"></script>
+<script src="./src/config.js"></script>
+<script src="./src/track.js"></script>
+<script src="./src/cars.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/race.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/photo.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
